@@ -1,2 +1,0 @@
-# SPC
-My C Program
